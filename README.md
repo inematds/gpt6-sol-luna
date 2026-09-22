@@ -31,4 +31,4 @@ Os benchmarks são publicados pela OpenAI, não reproduzidos neste projeto. O si
 
 Capa gerada na ferramenta de imagem embutida do Codex, com pedido de GPT Image 2.5; o retorno e os metadados não expõem a subversão. Não é possível certificar 2.5. Prompt e proveniência em [docs/imagem.md](docs/imagem.md).
 
-Versão: **1.0.0**. Pesquisa consultada em **2026-09-22**.
+Versão: **1.0.1**. Pesquisa consultada em **2026-09-22**.
