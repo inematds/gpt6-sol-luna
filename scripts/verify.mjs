@@ -28,3 +28,4 @@ const long=estimate(data.models[1],{...s,requests:1,inputTokens:272001,outputTok
 assert.equal(short,.554);assert(Math.abs(long-1.103004)<1e-10);
 for(const b of data.benchmarks)for(const r of b.rows)assert(r[1]>=0&&r[1]<=100);
 console.log('PASS: JSON consistency, JS syntax, anchors/assets, pricing, cache, tier, long-context boundary, benchmark ranges.');
+await import('./verify-i18n.mjs');

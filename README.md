@@ -4,11 +4,13 @@ Pesquisa do lançamento de 22/09/2026, comparações e planejamento de integraç
 
 **[Abrir guia e simulador](https://inematds.github.io/gpt6-sol-luna/guia/)**
 
+**Idiomas:** [Português](https://inematds.github.io/gpt6-sol-luna/guia/) · [English](https://inematds.github.io/gpt6-sol-luna/guia/en/) · [Español](https://inematds.github.io/gpt6-sol-luna/guia/es/)
+
 ![Capa GPT-6 Sol e Luna](capa/capa.png)
 
 ## Entregas
 
-- Análise em português com 11 referências oficiais e recomendações INEMA identificadas.
+- Análise em português, inglês e espanhol com 11 referências oficiais e recomendações INEMA identificadas.
 - Gráfico de preços e três avaliações selecionáveis, com esforço e metodologia.
 - Calculadora de texto: entrada comum, leitura/gravação de cache, contexto longo, modalidade e roteamento/revisão.
 - Gerador local de JSON para Responses; não envia requisições.
@@ -31,4 +33,17 @@ Os benchmarks são publicados pela OpenAI, não reproduzidos neste projeto. O si
 
 Capa gerada na ferramenta de imagem embutida do Codex, com pedido de GPT Image 2.5; o retorno e os metadados não expõem a subversão. Não é possível certificar 2.5. Prompt e proveniência em [docs/imagem.md](docs/imagem.md).
 
-Versão: **1.0.1**. Pesquisa consultada em **2026-09-22**.
+Versão: **1.1.1**. Pesquisa consultada em **2026-09-22**.
+
+## Manutenção multilíngue
+
+Fonte editorial: `i18n/source/pt.html`; textos e traduções revisadas em `i18n/source/pt.json` e `i18n/translations/{en,es}.json`. Chaves são hashes do texto original; textos novos exigem tradução explícita. Não editar as páginas geradas diretamente.
+
+```sh
+python3 scripts/build-i18n.py
+node scripts/verify.mjs
+```
+
+O gerador compartilha estrutura, lógica e imagens. Traduz conteúdo, acessibilidade, metadados, notas dos gráficos, validações e exemplos. Mantém os IDs de modelos, endpoints, chaves JSON e valores de benchmark. A troca de idioma preserva a seção e os campos do simulador na mesma aba. A URL determina o idioma; não há redirecionamento automático.
+
+As exportações de dados usam identificadores estáveis; o README e os documentos técnicos do repositório permanecem em português. A tradução não atualiza a pesquisa original de 22/09/2026. Nenhuma API de tradução foi chamada: custo de API de tradução US$ 0; consumo do agente não medido.
